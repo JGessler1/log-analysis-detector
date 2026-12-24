@@ -1,4 +1,4 @@
-> **Reference implementation:** The code in `detect.py` and `tests/` was written by Claude (the AI assistant) as a reference version. James's own implementation is in progress and will replace it.
+
 
 # Log-Analysis and Detection Script
 
